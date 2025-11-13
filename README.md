@@ -29,8 +29,6 @@ A criação do conteúdo do E-book foi fornecido pelas LLM's mencionadas e diagr
 
 ## Fornecedores
 
-## Fornecedores
-
 O conteúdo de aprendizado foi fornecido por:
 - [Santander Academy](https://www.santanderopenacademy.com/pt_br/index.html)
 - [DIO](https://web.dio.me/home)

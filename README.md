@@ -27,5 +27,11 @@ Criação de e-book sobre: Java, Spring e I.A. Trata-se de um estudo pessoal par
 
 A criação do conteúdo do E-book foi fornecido pelas LLM's mencionadas e diagramado por mim. Todos os dados textuais foram fornecidas pelas LLM's, não se trata de pesquisa acadêmica ou pessoal. Esse repositório é mais um, além do Podcast, para conhecer o que o mercado possui hoje para criação de conteúdo com I.A Generativa.
 
+## Fornecedores
 
+## Fornecedores
+
+O conteúdo de aprendizado foi fornecido por:
+- [Santander Academy](https://www.santanderopenacademy.com/pt_br/index.html)
+- [DIO](https://web.dio.me/home)
 
